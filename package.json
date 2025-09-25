@@ -1,0 +1,20 @@
+{
+  "name": "2025-09-23-turborepo",
+  "private": true,
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "lint": "turbo run lint",
+    "check-types": "turbo run check-types"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.2.4",
+    "turbo": "^2.5.8",
+    "typescript": "5.9.2",
+    "ultracite": "5.4.4"
+  },
+  "packageManager": "pnpm@10.17.1",
+  "engines": {
+    "node": ">=24.0.0"
+  }
+}
